@@ -44,3 +44,4 @@ class LoginPage(BasePage):
             return self.get_text(self.ERROR_MESSAGE)
         except TimeoutException:
             return None
+
